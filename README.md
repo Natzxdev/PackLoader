@@ -41,7 +41,7 @@ Get the latest `.jar` from the [Releases](https://github.com/natzxdev/PackLoader
 ## Quick start
 
 > [!IMPORTANT]
-> Players download the pack over HTTP from a **separate TCP port**, not through the normal game port. You need an **extra port** (default `8163`) that players can reach. On a hosting panel, create an extra port/allocation and put it in `http.port`. **Do not use the Minecraft port (25565).** If your host gives you only one port, use a [CDN](https://github.com/natzxdev/PackLoader/wiki/CDN) instead.
+> Players download the pack over HTTP from a **separate TCP port**, not through the normal game port. You need an **extra port** (default `8163`) that players can reach. On a hosting panel, create an extra port/allocation and put it in `http.port`. **Do not use the Minecraft port (25565).** If your host gives you only one port, use a [CDN](https://github.com/Natzxdev/PackLoader/wiki/CDN) instead.
 
 1. Put `PackLoader-<version>.jar` in `plugins/` and start the server once.
 2. Open `plugins/PackLoader/config.yml` and set:
@@ -101,7 +101,7 @@ Everything is in the [Wiki](https://github.com/natzxdev/PackLoader/wiki):
 
 ## Support
 
-Open an [issue](https://github.com/natzxdev/PackLoader/issues) and attach the file created by `/packloader diag`.
+Open an [issue](https://github.com/Natzxdev/PackLoader/issues) and attach the file created by `/packloader diag`.
 
 If PackLoader is useful to you, you can support development on [Sociabuzz](https://sociabuzz.com/natzxdev/give).
 
@@ -111,4 +111,4 @@ Copyright (c) 2026 Natzxdev. Released under the [MIT License](LICENSE).
 
 ---
 
-PackLoader by Natzxdev - [github.com/natzxdev](https://github.com/natzxdev)
+PackLoader by Natzxdev - [github.com/natzxdev](https://github.com/Natzxdev)
