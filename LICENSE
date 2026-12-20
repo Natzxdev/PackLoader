@@ -1,6 +1,27 @@
-MIT License
+PackLoader
+Copyright (c) 2026 Natzxdev (https://github.com/Natzxdev)
+Project repository: https://github.com/Natzxdev/PackLoader
 
-Copyright (c) 2026 Natzxdev (https://github.com/natzxdev)
+Required Notice: Copyright (c) 2026 Natzxdev (https://github.com/Natzxdev) - PackLoader (https://github.com/Natzxdev/PackLoader)
+
+# Additional Attribution & Protection Terms
+
+PackLoader is an original project written by Natzxdev.
+
+Every copy, fork, redistribution, modification, repost, or derivative work of PackLoader MUST:
+
+1. Keep the Required Notice line above intact, including the name "Natzxdev", the GitHub profile https://github.com/Natzxdev, and the repository link https://github.com/Natzxdev/PackLoader.
+2. Keep this license file intact in all copies, including the MIT License text below.
+3. Clearly state that the work is based on PackLoader by Natzxdev (https://github.com/Natzxdev/PackLoader).
+4. Not claim the original work as their own, and not remove or hide Natzxdev's attribution.
+5. Not use the name "PackLoader", "Ority", or any project logo/icon to imply that a fork, repost, or build is official, endorsed, or affiliated with Natzxdev without written permission.
+6. Not distribute this software bundled with malware, viruses, modified malicious code, or misleading installers. Any repost must link back to the official repository: https://github.com/Natzxdev/PackLoader
+
+Removing or altering the Required Notice line above, or failing to follow these additional terms, is a violation of this license.
+
+# MIT License
+
+Copyright (c) 2026 Natzxdev (https://github.com/Natzxdev)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
